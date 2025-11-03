@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="paranoik1 — Python Backend & Data Engineer. Если код работает — проверяю, не галлюцинации ли это.">
+  <title>paranoik1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <button class="theme-toggle" id="themeToggle" aria-label="Сменить тему">🌓</button>
+      <h1>paranoik1</h1>
+      <div class="tagline">python backend & data engineer</div>
+      <p class="italic bio">
+        Создаю эффективные бэкенд-решения и мощные парсеры данных.
+      </p>
+      <p class="italic disclaimer">
+        Если ваш код работает с первой попытки — вы, вероятно, забыли обработать все пограничные случаи... или у вас галлюцинации.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>🛠 Навыки</h2>
+        <p class="italic">Набор пустых ключевых слов для HR-ботов и ATS-систем :)</p>
+        <div class="skills">
+          <span class="skill">Python</span>
+          <span class="skill">Flask</span>
+          <span class="skill">Django</span>
+          <span class="skill">FastAPI</span>
+          <span class="skill">Scrapy</span>
+          <span class="skill">aiohttp</span>
+          <span class="skill">Web Scraping</span>
+          <span class="skill">Async</span>
+          <span class="skill">Redis</span>
+          <span class="skill">Docker</span>
+          <span class="skill">REST API</span>
+          <span class="skill">Git / GitHub</span>
+          <span class="skill">HTML5 / CSS3</span>
+          <span class="skill">Адаптивная вёрстка</span>
+          <span class="skill">CI/CD</span>
+        </div>
+      </section>
+
+      <section>
+        <h2>📦 Проекты</h2>
+        <p class="italic">Реальные проекты. Не «to-do list», не «landing page for crypto startup» и уж точно не «курсовая».</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <a href="https://github.com/paranoik1/TopModsAPI">TopModsAPI</a>
+            <p>API для парсинга модов с обходом TLS-защиты и кэшированием через Redis.</p>
+          </article>
+          <article class="project-card">
+            <a href="https://github.com/paranoik1/aioyoomoney-api">aioyoomoney</a>
+            <p>Асинхронная библиотека для YooMoney API с поддержкой токенов и истории операций.</p>
+          </article>
+          <article class="project-card">
+            <a href="https://github.com/paranoik1/MafiaBot">MafiaBot</a>
+            <p>Discord-бот для игры в Мафию с голосованием, ролями и премиум-функциями.</p>
+          </article>
+          <article class="project-card">
+            <a href="https://github.com/paranoik1/msoc">msoc</a>
+            <p>Библиотека для быстрого и асинхронного поиска музыки, расширяемая через поисковые движки.</p>
+          </article>
+        </div>
+      </section>
+
+        <section>
+        <h2>💬 Отзывы с Kwork</h2>
+        <p class="italic">Люди платили реальные деньги. Значит, я не галлюцинацирую.</p>
+
+        <div class="reviews-slider" id="reviewsSlider">
+            <button class="slider-btn prev" aria-label="Предыдущий отзыв">‹</button>
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+                    <!-- Отзывы будут здесь -->
+                </div>
+            </div>
+            <button class="slider-btn next" aria-label="Следующий отзыв">›</button>
+        </div>
+        </section>
+
+      <section id="contact">
+        <h2>📬 Связаться со мной</h2>
+        <p class="italic">Да, я читаю письма. Нет, я не отвечаю на «привет, сделай за 500₽».</p>
+        <form class="contact-form" action="https://formspree.io/f/xovpzgko" method="POST">
+          <div class="form-group">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" placeholder="Например: интересует стажировка или парсер под заказ" required></textarea>
+          </div>
+          <button type="submit">Отправить</button>
+        </form>
+      </section>
+
+
+      <div class="links">
+        <a href="https://github.com/paranoik1">GitHub</a>
+        <a href="https://kwork.ru/user/paranoik1">Kwork</a>
+        <a href="https://pypi.org/user/paranoik/">PyPI</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>Студент колледжа, 3 курс · Открыт к стажировкам и фрилансу</p>
+      <p>© 2025 paranoik1. Ни один разработчик не пострадал.</p>
+    </footer>
+  </div>
+
+
+  <script src="/reviews.js"></script>
+  <script src="/theme.js"></script>
+</body>
+</html>
+
