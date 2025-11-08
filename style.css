@@ -25,19 +25,17 @@ body {
     color: var(--text);
     font-family: 'Courier New', monospace;
     line-height: 1.6;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
     transition: background 0.3s, color 0.3s;
     padding: 0;
 }
-
-/* ===== КАСТОМНЫЙ КУРСОР ===== */
+/* 
 body {
     cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='3' fill='white'/%3E%3Canimate attributeName='r' values='2;3;2' dur='2s' repeatCount='indefinite'/%3E%3C/svg%3E"), default;
 }
     
 body.light-theme {
     cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='3' fill='black'/%3E%3Canimate attributeName='r' values='2;3;2' dur='2s' repeatCount='indefinite'/%3E%3C/svg%3E"), default;
-}
+} */
 
 .container {
     max-width: 800px;
@@ -205,10 +203,12 @@ footer {
 /* ===== АДАПТИВ ===== */
 @media (max-width: 600px) {
     h1 { font-size: 2rem; }
+
     .projects-grid { grid-template-columns: 1fr; }
+
     .theme-toggle {
-    top: -36px;
-    right: 0;
+        top: -36px;
+        right: 0;
     }
 }
 
@@ -255,18 +255,28 @@ button:hover {
     opacity: 0.9;
 }
 
-/* Отзывы */
-/* .reviews {
-    display: flex;
-    flex-direction: column;
-    gap: 1.2rem;
-    margin-top: 1rem;
+.reviews-slider {
+    position: relative;
+    max-width: 700px;
+    margin: 1.5rem auto 0;
+    overflow: hidden;
+    padding: 0 40px;
 }
 
-.review {
-    border-left: 2px solid var(--border);
-    padding-left: 1rem;
-    font-size: 0.95rem;
+.slider-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.slider-track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.review-slide {
+    min-width: 100%;
+    padding: 1.5rem;
+    align-content: center;
 }
 
 .review-author {
@@ -277,43 +287,10 @@ button:hover {
 .review-date {
     font-size: 0.85rem;
     color: var(--text-light);
-} */
-  .reviews-slider {
-    position: relative;
-    max-width: 700px;
-    margin: 1.5rem auto 0;
-    overflow: hidden;
-    padding: 0 40px;
-  }
-
-  .slider-wrapper {
-    overflow: hidden;
-    width: 100%;
-  }
-
-  .slider-track {
-    display: flex;
-    transition: transform 0.4s ease;
-  }
-
-  .review-slide {
-    min-width: 100%;
-    padding: 1.5rem;
-    /* border-left: 2px solid var(--border); */
-  }
-
-  .review-author {
-    font-weight: bold;
-    margin-bottom: 0.3rem;
-  }
-
-  .review-date {
-    font-size: 0.85rem;
-    color: var(--text-light);
     margin-bottom: 0.6rem;
-  }
+}
 
-  .slider-btn {
+.slider-btn {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -328,18 +305,18 @@ button:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-  }
+}
 
-  .slider-btn.prev { left: 0; }
-  .slider-btn.next { right: 0; }
+.slider-btn.prev { left: 0; }
+.slider-btn.next { right: 0; }
 
-  .slider-btn:hover {
+.slider-btn:hover {
     background: var(--text);
     color: var(--bg);
-  }
+}
 
-  @media (max-width: 600px) {
+@media (max-width: 600px) {
     .reviews-slider {
-      padding: 0 30px;
+        padding: 0 30px;
     }
-  }
+}
